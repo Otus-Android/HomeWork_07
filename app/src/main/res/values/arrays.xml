@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="chart_colors">
+        <item>@color/chart_1</item>
+        <item>@color/chart_2</item>
+        <item>@color/chart_3</item>
+        <item>@color/chart_4</item>
+        <item>@color/chart_5</item>
+        <item>@color/chart_6</item>
+        <item>@color/chart_7</item>
+        <item>@color/chart_8</item>
+        <item>@color/chart_9</item>
+        <item>@color/chart_10</item>
+    </integer-array>
+
+    <integer-array name="chart_colors_2">
+        <item>@color/chart_1</item>
+        <item>@color/chart_9</item>
+        <item>@color/chart_7</item>
+    </integer-array>
+</resources>

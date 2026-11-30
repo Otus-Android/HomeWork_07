@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="PieChart">
+        <attr name="showText" format="boolean" />
+        <attr name="sortByValues" format="boolean" />
+        <attr name="colors" format="reference" />
+        <attr name="animationDuration" format="integer" />
+    </declare-styleable>
+</resources>

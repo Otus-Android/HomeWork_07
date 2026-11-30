@@ -43,6 +43,7 @@ swipetorefresh = { group = "androidx.swiperefreshlayout", name = "swiperefreshla
 androidx-datastore = { module = "androidx.datastore:datastore", version.ref = "androidXDatastore" }
 androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "androidXDatastore" }
 kotlinx-coroutines-rx2 = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-rx2",  version.ref = "kotlinx-coroutines-rx2" }
+kotlinx-serialization =  { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version = "1.13.0" }
 
 [bundles]
 network = ["okhttp", "okhttp-logging-interceptor", "retrofit", "retrofit-converter-gson"]
@@ -51,4 +52,6 @@ network = ["okhttp", "okhttp-logging-interceptor", "retrofit", "retrofit-convert
 androidApplication = { id = "com.android.application", version.ref = "agp" }
 kotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 androidLibrary = { id = "com.android.library", version.ref = "agp" }
+serialization =  { id = "org.jetbrains.kotlin.plugin.serialization",  version = "2.4.21" }
+
 

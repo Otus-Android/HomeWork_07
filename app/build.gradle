@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.androidApplication)
     alias(libs.plugins.kotlinAndroid)
+    alias(libs.plugins.serialization)
 }
 
 android {
@@ -50,6 +51,7 @@ dependencies {
     implementation libs.bundles.network
     implementation libs.androidx.datastore
     implementation libs.androidx.datastore.preferences
+    implementation libs.kotlinx.serialization
 
     testImplementation libs.junit
     androidTestImplementation libs.androidx.test.ext.junit
