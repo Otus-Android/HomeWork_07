@@ -7,4 +7,16 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+        <!-- Палитра для диаграмм -->
+    <color name="chart_1">#FF4D6D</color>
+    <color name="chart_2">#FF8C42</color>
+    <color name="chart_3">#FFD23F</color>
+    <color name="chart_4">#06D6A0</color>
+    <color name="chart_5">#00B4D8</color>
+    <color name="chart_6">#4361EE</color>
+    <color name="chart_7">#9B5DE5</color>
+    <color name="chart_8">#F15BB5</color>
+    <color name="chart_9">#06C755</color>
+    <color name="chart_10">#FF6B35</color>
 </resources>
